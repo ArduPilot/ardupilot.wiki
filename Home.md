@@ -1,12 +1,13 @@
 # Ardupilot links:
 
-[Community](http://diydrones.com)
+[Community - DIYDrones](http://diydrones.com)<br>
+[Issues List](https://github.com/diydrones/ardupilot/issues)<br>
+[Support Forum](http://ardupilot.com/forum)
 
-[Developer Wiki](http://dev.ardupilot.com)
-[Plane wiki](http://plane.ardupilot.com)
-[Copter wiki](http://copter.ardupilot.com)
-[Rover wiki](http://rover.ardupilot.com)
-[Antenna Tracker wiki](http://antennatracker.ardupilot.com)
-[Mission Planner wiki](http://planner.ardupilot.com)
-
-[Issues List](https://github.com/diydrones/ardupilot/issues)
+[Developer Wiki](http://dev.ardupilot.com)<br>
+[Plane wiki](http://plane.ardupilot.com)<br>
+[Copter wiki](http://copter.ardupilot.com)<br>
+[Rover wiki](http://rover.ardupilot.com)<br>
+[Antenna Tracker wiki](http://antennatracker.ardupilot.com)<br>
+[Mission Planner wiki](http://planner.ardupilot.com)<br>
+[APM Planner 2 wiki](http://planner2.ardupilot.com)<br>
